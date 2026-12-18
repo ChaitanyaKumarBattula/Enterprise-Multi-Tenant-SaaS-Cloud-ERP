@@ -1,0 +1,14 @@
+.git
+.env
+.secrets
+.venv
+logs
+backups
+media
+evidence
+docs
+KNOWLEDGE_BASE
+
+# V19: cloud configuration and state are never part of the local image.
+CLOUD_ENGINEERING_TERRAFORM
+

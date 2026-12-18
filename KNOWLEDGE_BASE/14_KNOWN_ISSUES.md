@@ -1,0 +1,1 @@
+See docs/S16_INTEGRATION.md and historical stage notes for known gaps. Full runtime KB, original M01 catalogue reconciliation, full approved FR traceability, production, backup, load, browser and security gates remain open. Partial RLS and audit functionality have runtime evidence; full coverage is not claimed.

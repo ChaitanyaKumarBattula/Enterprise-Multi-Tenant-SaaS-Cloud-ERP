@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+export MP="$(cat /run/secrets/db_migrator)" RP="$(cat /run/secrets/db_runtime)"
+psql -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname "$POSTGRES_DB" <<'SQL'
+\getenv mp MP
+\getenv rp RP
+CREATE ROLE p06_migrator LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS PASSWORD :'mp';
+CREATE ROLE p06_runtime LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS PASSWORD :'rp';
+REVOKE ALL ON DATABASE p06_erp FROM PUBLIC;
+GRANT CONNECT ON DATABASE p06_erp TO p06_migrator,p06_runtime;
+REVOKE ALL ON SCHEMA public FROM PUBLIC;
+ALTER SCHEMA public OWNER TO p06_migrator;
+GRANT USAGE ON SCHEMA public TO p06_runtime;
+SQL
+unset MP RP

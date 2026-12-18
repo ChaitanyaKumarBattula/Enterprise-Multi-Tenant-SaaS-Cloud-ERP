@@ -1,0 +1,1579 @@
+{
+  "mode": "static",
+  "coverage_warning": "Runtime metadata not captured; full verification pending",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "01bc8e7212125239e6d9ebc1d45812bf3f902cf77df3e4dd788f5521fb33e99a",
+      "size": 73
+    },
+    {
+      "path": ".env.example",
+      "sha256": "dc04545abd811761a85b227f0fce7f087441966a544319598a0c67d9e5fa314b",
+      "size": 131
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "f1dd9b1e3e8866bfb51ea1542b51bfcbca7ce503ac769653be451b416085b292",
+      "size": 85
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "92ed98b6a13309780cc1eda06a55ae355625162af48e5946615b8788e899b065",
+      "size": 101
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "1da4ee31a0f0dde1421d4f1342350781db067f5ea435336c8defa6a187149db6",
+      "size": 6744
+    },
+    {
+      "path": "CODES/Generate_Knowledge_Base.py",
+      "sha256": "4c07b404a2b410d401ced38e3afff890f14dea5c4c56a751ff2eadb57c53caac",
+      "size": 1705
+    },
+    {
+      "path": "CODES/Verify_Knowledge_Base.py",
+      "sha256": "7b6f1f5d3877030ef819ed3943e89af495ae8aad930464f4fd8b672893a95a1c",
+      "size": 514
+    },
+    {
+      "path": "CODES/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "sha256": "66b835d2380f76e40b25c8428744a6c437d2e22a7db04cbb4bc2fb304d45bc37",
+      "size": 11930
+    },
+    {
+      "path": "CODES/audit_completion_probe.py",
+      "sha256": "af05d1e221776662010a09e276f7ad735fdf40c2a8f4c21f5559f79b17b78ce3",
+      "size": 2000
+    },
+    {
+      "path": "CODES/beat_probe.py",
+      "sha256": "11c4446100231f57d4506dbbdcc56ee944e0d172012d00c97fbfb87417a6a94d",
+      "size": 3027
+    },
+    {
+      "path": "CODES/crm_probe.py",
+      "sha256": "eadaaec49f622354a7a8478da455e3f739aba548a77b94be598ebdbc03d8f63b",
+      "size": 3684
+    },
+    {
+      "path": "CODES/employee_probe.py",
+      "sha256": "04ad757ac55765b557e31f4d0df4d7bd4321be64e39ad9b3dd1c6577821f6b2a",
+      "size": 4503
+    },
+    {
+      "path": "CODES/environment_audit.py",
+      "sha256": "870a6e6d47d5a2d9c4f4298ebc772972a675327784e78926be062752f5ffe731",
+      "size": 4698
+    },
+    {
+      "path": "CODES/finance_probe.py",
+      "sha256": "9b63c791039934b40a6d8edf182400473302b76988ee667bd40f612fee7bc01e",
+      "size": 4483
+    },
+    {
+      "path": "CODES/hr_probe.py",
+      "sha256": "08ae89a914a7073303e222b10a22d254b811251678d49477f19efb73b40a2623",
+      "size": 4593
+    },
+    {
+      "path": "CODES/inventory_probe.py",
+      "sha256": "4c04b01d453b245b4cbdcbb9e971d6d56d9e235fcf57454926761e54f0068f55",
+      "size": 5715
+    },
+    {
+      "path": "CODES/procurement_probe.py",
+      "sha256": "402f970501170245a6cae21bc382616eb1b89994fa6c411cc7ce1df2720eb79f",
+      "size": 5497
+    },
+    {
+      "path": "CODES/project_probe.py",
+      "sha256": "482f0d9f96ab9ae0febc7f715190aa215300aa6c1c5e2f6aba52ffc1b5dcb160",
+      "size": 5246
+    },
+    {
+      "path": "CODES/reporting_probe.py",
+      "sha256": "a317c25094536477edfa657c62156cb6d425b63808296c5580bfac44c648ce5d",
+      "size": 3214
+    },
+    {
+      "path": "CODES/runtime_probe.py",
+      "sha256": "8b8b7d0d3765d35490bab4f0ac00005893c027b5994245af91735fdde90b2454",
+      "size": 1537
+    },
+    {
+      "path": "CODES/sales_probe.py",
+      "sha256": "df81ea71311c22bdbd91d4e1dbdc10c3ad70c9ed20af436b81096ff1235c25e3",
+      "size": 7170
+    },
+    {
+      "path": "CODES/security_lifecycle_probe.py",
+      "sha256": "e28526fd7cf2432655026846d2aa91eb5bf19e8092eb873fc62245ed487bda75",
+      "size": 2499
+    },
+    {
+      "path": "CODES/security_web_probe.py",
+      "sha256": "fdd22232b4ff0549aa8c29654cd21aed2a6b3e652d9546ec184072ff69ce63f2",
+      "size": 1973
+    },
+    {
+      "path": "CODES/setup_local.py",
+      "sha256": "67af7eaea4c9ce6970216358307c6dd16982f663533f02794db38dee4b94553f",
+      "size": 1011
+    },
+    {
+      "path": "CODES/tenant_probe.py",
+      "sha256": "7e6c68cbd5517e8e0dc0517ab3b3fb500602527dcf1225be213a82fa8f10d849",
+      "size": 3254
+    },
+    {
+      "path": "CODES/tenant_web_probe.py",
+      "sha256": "a87d133f6055baffa1e5ab3c34f38915145b1c191882b695ec9b2a0f756faaa0",
+      "size": 1976
+    },
+    {
+      "path": "CODES/workflow_probe.py",
+      "sha256": "35fdc0a78c7d442cc29d6392e9bfb18bff2de2f0ac31b0c2589616752d967b71",
+      "size": 4634
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "f0a857042c777180ebbd1d0fd85e53ce71c50a72a23b09980fb3240d35a7504a",
+      "size": 267
+    },
+    {
+      "path": "README.md",
+      "sha256": "282ccbc79080ccb08d941f6be1cb3e8611901814412eb2dd9c78a514fb95a266",
+      "size": 6058
+    },
+    {
+      "path": "Run_Project.cmd",
+      "sha256": "b4e9aa9bedddcfec7a7b18623b10c42065a100d2f7eabb510d3f2ff18e7e62bc",
+      "size": 11563
+    },
+    {
+      "path": "TROUBLESHOOTING.md",
+      "sha256": "0f0f6d127fa13b7a8e8a066ee227a5927a9ba4b79ca992dee54b9d6d4bc1b90d",
+      "size": 3352
+    },
+    {
+      "path": "apps/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "apps/core/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "apps/core/advanced_finance_models.py",
+      "sha256": "7be71585aece6b0a6b22a014898b6e3ca8537c8e67e2fe1907b49d936e56b695",
+      "size": 2092
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "sha256": "86abdefb3f7053f7a329ecf622295f4fba3ff27d2ac3371e32608525a30c11db",
+      "size": 8514
+    },
+    {
+      "path": "apps/core/crm_models.py",
+      "sha256": "ae15631a87b801ca40fff38fea2a4b74df4ec64a2b60da5f86eae53ff3fc072c",
+      "size": 2738
+    },
+    {
+      "path": "apps/core/crm_views.py",
+      "sha256": "4ecb7082397d60dd2bee562ecb5600a5805af76b52a55e891fbf69fb4cc0391b",
+      "size": 4336
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "sha256": "646c2cbfeb5868fc1db5661b9b378f316535bf7cbe0f01823ccfb332f24a842d",
+      "size": 6506
+    },
+    {
+      "path": "apps/core/finance_models.py",
+      "sha256": "9f542912402f01eea30ffe9a5ca413f000b34c61d65e11c912408915147f34d9",
+      "size": 1569
+    },
+    {
+      "path": "apps/core/finance_views.py",
+      "sha256": "0a432cf993cba862475f1636ebe3c1bb296ab72cd3c2ae66849b0567ff38fe1e",
+      "size": 3707
+    },
+    {
+      "path": "apps/core/hr_models.py",
+      "sha256": "21060b01f88e59472f3728ab591da5e030ae5a7492eb7414cc86fa815a79a137",
+      "size": 2629
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "sha256": "22170b9e3519405539f2a515ab19a27cf59f90e72240b7f5ce09f92e23962402",
+      "size": 5660
+    },
+    {
+      "path": "apps/core/inventory_models.py",
+      "sha256": "b8117d216f0e04687694ba404c2b0ef0aaf2794b7271dc8933c28b326c27c161",
+      "size": 2316
+    },
+    {
+      "path": "apps/core/inventory_views.py",
+      "sha256": "b93f8dbd7f79b054aea808c9783a8711dce08f3ecb138f59ea611f8ea882a43c",
+      "size": 3743
+    },
+    {
+      "path": "apps/core/management/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "apps/core/management/commands/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "apps/core/management/commands/security_operator.py",
+      "sha256": "937a57b36ec7f9eae9a23bdd180c61f6e0d06de3ea89e67ce01f6a056d5e8f91",
+      "size": 1303
+    },
+    {
+      "path": "apps/core/management/commands/seed_advanced_finance.py",
+      "sha256": "0200c930e83bd1d343a3bd30cb653264c40502fc34e4485ffabd762d2c4126c1",
+      "size": 828
+    },
+    {
+      "path": "apps/core/management/commands/seed_crm.py",
+      "sha256": "a0d7a2c5bb1a4010d2ddc0a74f620ea3cf4dcb55c6e54b06807226e838bbec5c",
+      "size": 933
+    },
+    {
+      "path": "apps/core/management/commands/seed_employees.py",
+      "sha256": "832ebda42217d36cc8558ef46c41446a1523d070bc51b13d33645e3fe9085ef0",
+      "size": 1487
+    },
+    {
+      "path": "apps/core/management/commands/seed_finance.py",
+      "sha256": "0f953277f22a565460739a319e864f86958171610ecd3a72fb7191570739ec45",
+      "size": 891
+    },
+    {
+      "path": "apps/core/management/commands/seed_hr.py",
+      "sha256": "53d86dce1387f167f6adfb74ddbbf221c5a52fa279296e69cdaf49150bc9bc5d",
+      "size": 1841
+    },
+    {
+      "path": "apps/core/management/commands/seed_inventory.py",
+      "sha256": "eccb9b56aa08bc8d9f6e5120c02c1db8f7660c264c6ec75121f05963a3508cbc",
+      "size": 1217
+    },
+    {
+      "path": "apps/core/management/commands/seed_procurement.py",
+      "sha256": "6ae80ea4ed74ac686e41125bfa8f5194eab0df86f5c8907d1fa880405c9b4317",
+      "size": 725
+    },
+    {
+      "path": "apps/core/management/commands/seed_projects.py",
+      "sha256": "9cd9035ec6c785022a73bf393139916d3df0698e0ecd6e7f6616b51a2ab9aa2e",
+      "size": 1268
+    },
+    {
+      "path": "apps/core/management/commands/seed_sales.py",
+      "sha256": "32ddc402a03ab16ec89fade0baed416615eefb9b9666e1d9b5869e718c7e1516",
+      "size": 824
+    },
+    {
+      "path": "apps/core/management/commands/seed_workflows.py",
+      "sha256": "09b0e718e7566c07632f0b2b083ea488b8cbcfffd82d4344dcedc9f452d426b1",
+      "size": 1338
+    },
+    {
+      "path": "apps/core/management/commands/tenant_operator.py",
+      "sha256": "361305cca19d851044cdca904dd168f953f7abe86923c95a1a769a744919b0b6",
+      "size": 3666
+    },
+    {
+      "path": "apps/core/migrations/0001_initial.py",
+      "sha256": "6194095cb001f727949bbc8867bc73fb0fd800fcba6787bcea54690c4e0f1593",
+      "size": 3576
+    },
+    {
+      "path": "apps/core/migrations/0002_tenant_candidate.py",
+      "sha256": "c5109b4737afb53a5c2bec84af28da47b45aa05a94c949d6abadbf2b17fe0b16",
+      "size": 6355
+    },
+    {
+      "path": "apps/core/migrations/0003_security_candidate.py",
+      "sha256": "afdd35b7d240087495824719ce61603b21bbf370be04c38f1ca24fe79dabbe58",
+      "size": 2970
+    },
+    {
+      "path": "apps/core/migrations/0004_employee_candidate.py",
+      "sha256": "d20036c32db23d3343a54dcb7c6e8f17bf221596f0cc937ed9055762b86a9afb",
+      "size": 4631
+    },
+    {
+      "path": "apps/core/migrations/0005_hr_candidate.py",
+      "sha256": "b6452b1cfc58b20a13eabe48270a467f5669d847af2036c51ca4b047009415c1",
+      "size": 5187
+    },
+    {
+      "path": "apps/core/migrations/0006_workflow_candidate.py",
+      "sha256": "a3610e039bd1d341bb29162f06c6c47d8e7b7134cb911de4542737567fbdbe42",
+      "size": 6904
+    },
+    {
+      "path": "apps/core/migrations/0007_crm_candidate.py",
+      "sha256": "2ca4224af8201eddc1ca24f39ef2f300ba912c3487e2982a0f35f92eb0f2cbd3",
+      "size": 11145
+    },
+    {
+      "path": "apps/core/migrations/0008_inventory_candidate.py",
+      "sha256": "7d65e5f47ed2198223856239874901999524b116195073775c0d9eb8d0825897",
+      "size": 9653
+    },
+    {
+      "path": "apps/core/migrations/0009_finance_candidate.py",
+      "sha256": "1e02a3e8f8bab9d789f7aaf9839c9be2760e4a3a2c8ffd8c86087e3fb0dc8f37",
+      "size": 5556
+    },
+    {
+      "path": "apps/core/migrations/0010_procurement_candidate.py",
+      "sha256": "ed1d180ba1c123539a37ef6ccbc9e4459ab2a9bed31915d1b1aa90d509f52849",
+      "size": 9925
+    },
+    {
+      "path": "apps/core/migrations/0011_sales_candidate.py",
+      "sha256": "8c6ae39ea1f80e984d930a0a61e4eef4ac991c3222ec369909924d64843ebc09",
+      "size": 8165
+    },
+    {
+      "path": "apps/core/migrations/0012_project_candidate.py",
+      "sha256": "8f759a5e572803e212c90e10fcca2ca201806207a7ccdb83faaefe9314881d5c",
+      "size": 10050
+    },
+    {
+      "path": "apps/core/migrations/0013_advanced_finance_candidate.py",
+      "sha256": "02a12093c75b57a33ee2cffc3e03c157847d2e4b9c4997ffc5ec0bacb4b0a677",
+      "size": 15663
+    },
+    {
+      "path": "apps/core/migrations/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "apps/core/models.py",
+      "sha256": "8413baabad90b00a76e0dff7807bbec93d6070e09473bace48bd499b1e3f88c3",
+      "size": 7562
+    },
+    {
+      "path": "apps/core/privacy_middleware.py",
+      "sha256": "a1bc257b13247478d953771049300d15f8b6c6f0baa3e2fe6f36918df9842ec8",
+      "size": 610
+    },
+    {
+      "path": "apps/core/procurement_models.py",
+      "sha256": "664b73dc9ebded1eae128dc8173865bc82ec025f8c8be00004816ff1e3b98868",
+      "size": 2109
+    },
+    {
+      "path": "apps/core/procurement_views.py",
+      "sha256": "9721c54390337db4daaa2d056246a857bd97a1d3fcc71ae29cb7967adca224ba",
+      "size": 4206
+    },
+    {
+      "path": "apps/core/project_models.py",
+      "sha256": "a0c4dbd87a58adc52f363e7d465f52d4adc27c89c6e125ae1413f1091a37b074",
+      "size": 2013
+    },
+    {
+      "path": "apps/core/project_views.py",
+      "sha256": "389e3fd9f617fc44d81cdec3e6089b329dfef89af0bee723cffc1f3e00bfc12e",
+      "size": 4397
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "sha256": "a099b00aaad8d6fc4ed866830544f49339b8f6825048e5126dcef56f66b54872",
+      "size": 4717
+    },
+    {
+      "path": "apps/core/sales_models.py",
+      "sha256": "b8f1c25c78f9338c381f60968126c8890cb3c131de38ba8bc13844aeaf43208e",
+      "size": 1686
+    },
+    {
+      "path": "apps/core/sales_views.py",
+      "sha256": "c3add7c85133da2663232c4a9efd316d050d9df7757bc85cee8a4f2a201024fa",
+      "size": 3770
+    },
+    {
+      "path": "apps/core/services.py",
+      "sha256": "2caef41152798fabdcbed86999b086c02d98bd2b9034ce9456baab5faf22a0fc",
+      "size": 2519
+    },
+    {
+      "path": "apps/core/tasks.py",
+      "sha256": "b603ab735e8d52b5828bc1ea2002d8020e0742109995795439bae4d627f492f7",
+      "size": 69
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "sha256": "a0a71f335f7728d9a939eeace08f0fcebecda7981f07bfb30b2c1d9aca725fc3",
+      "size": 4942
+    },
+    {
+      "path": "apps/core/views.py",
+      "sha256": "182e01d25deb293db670bbe5eb77cc778b477473053c7a18999e2aa791b29591",
+      "size": 5046
+    },
+    {
+      "path": "apps/core/workflow_models.py",
+      "sha256": "fd2e0366a7da473e0c0215881cf53deebc3fd05df22e807c106904e25b63d042",
+      "size": 2282
+    },
+    {
+      "path": "apps/core/workflow_views.py",
+      "sha256": "2a7aee8b6646cd6da0c7764eeae1f03be446b04749cbd4ee19eeb7274620bcb6",
+      "size": 3342
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "f6b35a85743b8ffc966c0073a1da21c8b93fec0f1b5887bbb5b73b2f40cf74c7",
+      "size": 2295
+    },
+    {
+      "path": "config/__init__.py",
+      "sha256": "836cf2154a6e0e82bde5275a51b00f265885ae1101a605186fa37d59c137613c",
+      "size": 61
+    },
+    {
+      "path": "config/celery.py",
+      "sha256": "260f8faf8512ddfa98adde4ed46f19cc915186257c8628905898644c095db3a4",
+      "size": 217
+    },
+    {
+      "path": "config/settings/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "config/settings/local.py",
+      "sha256": "325ade10f36f115ef53be3f56e0b77ca92d32123e045f21866522d96b79a5f54",
+      "size": 2155
+    },
+    {
+      "path": "config/urls.py",
+      "sha256": "763fa986f939135f43b5ebf68ee9c0dfcf6bfd9bba438a5dbf0befbef3ea5c3d",
+      "size": 3422
+    },
+    {
+      "path": "infra/postgres/01-roles.sh",
+      "sha256": "4d20bf077e9f4db3a8ebe9849269247c29634b0d86c27f2fa74d5331a5b9e4c9",
+      "size": 679
+    },
+    {
+      "path": "locks/README.md",
+      "sha256": "983cb0c5371d28be9eb675fa27353ceba9682fd527bc29c37a266ffd1b1365cd",
+      "size": 110
+    },
+    {
+      "path": "manage.py",
+      "sha256": "e04c524a192865dbad60d0cb7432fe7ec08f1619256980495c52d66a15bde9b3",
+      "size": 223
+    },
+    {
+      "path": "pytest.ini",
+      "sha256": "4d7e0558cd526f526e270c29b2ef3d1ee63934cd27ba31aa06e557fcfa3a18fd",
+      "size": 199
+    },
+    {
+      "path": "requirements/base.in",
+      "sha256": "4e4d6e2fe449d273dfd44149873572bc38422947a6f257f36647a19c4b5bc1d2",
+      "size": 245
+    },
+    {
+      "path": "requirements/dev.in",
+      "sha256": "7fa142a0cb88d7ebed713131134788d1014525141974029e15c49509ddcf8289",
+      "size": 188
+    },
+    {
+      "path": "templates/advanced_finance_dashboard.html",
+      "sha256": "360a7634d20e29c849c38aff1ed2a4e3425424a7cbd9505bcd3b0e60cee0b1a4",
+      "size": 3395
+    },
+    {
+      "path": "templates/companies.html",
+      "sha256": "efc030b54ff0743eb882babeb4fc8095c1cdd2e859f26d9260bacadce9878a77",
+      "size": 493
+    },
+    {
+      "path": "templates/company_workspace.html",
+      "sha256": "c06f5fb63c2ac164aa1b17c5114943769ee9d073839cf3adcbd019af9f39ed43",
+      "size": 2399
+    },
+    {
+      "path": "templates/crm_dashboard.html",
+      "sha256": "6f525d607bcafbd0fc1843d46e560eceeaf50495074c556f66e1f3851b7f42c8",
+      "size": 3157
+    },
+    {
+      "path": "templates/employee_detail.html",
+      "sha256": "e37b75b88be00065550fbf7907f757694f9e8d7a6fc2d640ca954f5da32e890e",
+      "size": 1179
+    },
+    {
+      "path": "templates/employee_directory.html",
+      "sha256": "7ce873c9cbb6a5303cd0251b37b366772944b10a9350ae6434de30f85f9256c9",
+      "size": 2242
+    },
+    {
+      "path": "templates/employee_form.html",
+      "sha256": "0ca869a418d89a3e56c9cffa74a758075cf80f3efc750bb516cf2bae0cd8a414",
+      "size": 403
+    },
+    {
+      "path": "templates/erp_base.html",
+      "sha256": "9546d3d32bd75f0d38a832a30157c1a031124ac5580a10786e803db67cc87421",
+      "size": 2425
+    },
+    {
+      "path": "templates/finance_dashboard.html",
+      "sha256": "d0db9b695fce895a42e1a71de2b0e68fba3cb7437b998513e79d03f3618b1307",
+      "size": 1911
+    },
+    {
+      "path": "templates/foundation.html",
+      "sha256": "157ba5c180f4b463a3b72bc574b692cd38382c81dab2e78a3954a2c4b56a5dc5",
+      "size": 454
+    },
+    {
+      "path": "templates/hr_dashboard.html",
+      "sha256": "6a1bd7399e06727b531a13fca22faaa842e224111f5db4481e332c9033f99442",
+      "size": 2864
+    },
+    {
+      "path": "templates/inventory_dashboard.html",
+      "sha256": "a2fb361db9c11c7358ffd5e1e1f613aaa3421622009dac6dfef291e3bcd1f051",
+      "size": 2362
+    },
+    {
+      "path": "templates/login.html",
+      "sha256": "12fdd2274fcfd0158f3741207b0b660908a1cb275442a1d48e9b285414ffddf5",
+      "size": 1422
+    },
+    {
+      "path": "templates/procurement_dashboard.html",
+      "sha256": "aa15bb26fa7d96f06f174a4b96b51ad90551a3cd9da45a9b41bfdbafdfe2e878",
+      "size": 2727
+    },
+    {
+      "path": "templates/project_dashboard.html",
+      "sha256": "8056d440a95c8a90dba4619e3a2877a2f5a491be1f9260d246253aa6baf87ea8",
+      "size": 2601
+    },
+    {
+      "path": "templates/reporting_dashboard.html",
+      "sha256": "a66d59f332a8990777fab56cf0af6eecdfee7cdf680bdc7dd9448146452237bb",
+      "size": 2161
+    },
+    {
+      "path": "templates/sales_dashboard.html",
+      "sha256": "b0bf00cf71e3a50b4a160d7775176da34a56de5e966e1fcb54ef638dc14d1b51",
+      "size": 2326
+    },
+    {
+      "path": "templates/security_audit.html",
+      "sha256": "164c2d91272ab0cd5c9ae3de7855ab0a44453927cfcff903b4c472c60fd3a5f1",
+      "size": 1685
+    },
+    {
+      "path": "templates/workflow_dashboard.html",
+      "sha256": "8ffdacd18538569fb0de59feea4a2433c6480c3b09c6f1b261c5329bf51a54a4",
+      "size": 1941
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "tests/test_foundation.py",
+      "sha256": "e62c17c17c0506afc733cafa9dc32817df21402e94070a77a1e5c75a00caaac7",
+      "size": 608
+    }
+  ],
+  "functions": [
+    {
+      "path": "CODES/Generate_Knowledge_Base.py",
+      "name": "inventory",
+      "line": 4,
+      "signature": "root"
+    },
+    {
+      "path": "CODES/Generate_Knowledge_Base.py",
+      "name": "main",
+      "line": 16,
+      "signature": ""
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "report_rows",
+      "line": 76,
+      "signature": ""
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "metric",
+      "line": 79,
+      "signature": "rows, label, expected"
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "deny",
+      "line": 117,
+      "signature": "fn"
+    },
+    {
+      "path": "CODES/advanced_finance_probe.py",
+      "name": "direct",
+      "line": 129,
+      "signature": "lines, period_id=period.pk"
+    },
+    {
+      "path": "CODES/audit_completion_probe.py",
+      "name": "identity",
+      "line": 12,
+      "signature": "code"
+    },
+    {
+      "path": "CODES/beat_probe.py",
+      "name": "main",
+      "line": 32,
+      "signature": ""
+    },
+    {
+      "path": "CODES/beat_probe.py",
+      "name": "__init__",
+      "line": 13,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/beat_probe.py",
+      "name": "apply_async",
+      "line": 20,
+      "signature": "self, entry, producer=None, advance=True, **kwargs"
+    },
+    {
+      "path": "CODES/crm_probe.py",
+      "name": "client",
+      "line": 13,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/crm_probe.py",
+      "name": "redirect_request",
+      "line": 11,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/crm_probe.py",
+      "name": "call",
+      "line": 15,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/employee_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/employee_probe.py",
+      "name": "call",
+      "line": 28,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/environment_audit.py",
+      "name": "run",
+      "line": 14,
+      "signature": "label, args, timeout=120, required=True, allowed=(0,)"
+    },
+    {
+      "path": "CODES/environment_audit.py",
+      "name": "check",
+      "line": 30,
+      "signature": "label, condition"
+    },
+    {
+      "path": "CODES/finance_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/finance_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/finance_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/hr_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/hr_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/hr_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/inventory_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/inventory_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/inventory_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/inventory_probe.py",
+      "name": "post",
+      "line": 47,
+      "signature": "kind, qty, ref, source='', destination=''"
+    },
+    {
+      "path": "CODES/procurement_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/procurement_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/procurement_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/project_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/project_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/project_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/reporting_probe.py",
+      "name": "client",
+      "line": 15,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/reporting_probe.py",
+      "name": "redirect_request",
+      "line": 13,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/reporting_probe.py",
+      "name": "call",
+      "line": 17,
+      "signature": "path, data=None"
+    },
+    {
+      "path": "CODES/runtime_probe.py",
+      "name": "secret",
+      "line": 10,
+      "signature": "n"
+    },
+    {
+      "path": "CODES/sales_probe.py",
+      "name": "client",
+      "line": 16,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/sales_probe.py",
+      "name": "redirect_request",
+      "line": 14,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/sales_probe.py",
+      "name": "call",
+      "line": 18,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "CODES/security_lifecycle_probe.py",
+      "name": "redirect_request",
+      "line": 15,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/security_lifecycle_probe.py",
+      "name": "call",
+      "line": 26,
+      "signature": "path, data=None"
+    },
+    {
+      "path": "CODES/security_web_probe.py",
+      "name": "identity",
+      "line": 10,
+      "signature": "code"
+    },
+    {
+      "path": "CODES/security_web_probe.py",
+      "name": "client_for",
+      "line": 15,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/tenant_probe.py",
+      "name": "secret",
+      "line": 17,
+      "signature": "n"
+    },
+    {
+      "path": "CODES/workflow_probe.py",
+      "name": "client",
+      "line": 14,
+      "signature": "user"
+    },
+    {
+      "path": "CODES/workflow_probe.py",
+      "name": "redirect_request",
+      "line": 12,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "CODES/workflow_probe.py",
+      "name": "call",
+      "line": 16,
+      "signature": "path, data=None, csrf=True"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "line",
+      "line": 63,
+      "signature": "account, side, amount"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "post_journal",
+      "line": 66,
+      "signature": "tid, actor, data, lines, **source"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "dashboard",
+      "line": 74,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "clean_month",
+      "line": 14,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "__init__",
+      "line": 22,
+      "signature": "self, tid, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "__init__",
+      "line": 36,
+      "signature": "self, tid, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "__init__",
+      "line": 45,
+      "signature": "self, tid, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "__init__",
+      "line": 53,
+      "signature": "self, tid, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/advanced_finance_views.py",
+      "name": "clean",
+      "line": 58,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/crm_views.py",
+      "name": "dashboard",
+      "line": 26,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/crm_views.py",
+      "name": "transition",
+      "line": 52,
+      "signature": "request, tenant_id, kind, object_id"
+    },
+    {
+      "path": "apps/core/crm_views.py",
+      "name": "clean_value",
+      "line": 19,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "get_employee",
+      "line": 31,
+      "signature": "tenant_id, employee_id, lock=False"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "directory",
+      "line": 50,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "detail",
+      "line": 67,
+      "signature": "request, tenant_id, employee_id"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "register",
+      "line": 75,
+      "signature": "request, tenant_id, employee_id=None"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "submit",
+      "line": 97,
+      "signature": "request, tenant_id, employee_id"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "__init__",
+      "line": 18,
+      "signature": "self, *args, tenant_id, **kwargs"
+    },
+    {
+      "path": "apps/core/employee_views.py",
+      "name": "clean_email",
+      "line": 25,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/finance_views.py",
+      "name": "dashboard",
+      "line": 35,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/finance_views.py",
+      "name": "clean_code",
+      "line": 16,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/finance_views.py",
+      "name": "__init__",
+      "line": 22,
+      "signature": "self, tenant_id, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/finance_views.py",
+      "name": "clean",
+      "line": 27,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/hr_models.py",
+      "name": "available",
+      "line": 13,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/hr_models.py",
+      "name": "__str__",
+      "line": 14,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "name": "employee_lock",
+      "line": 31,
+      "signature": "employee_id"
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "name": "ledger",
+      "line": 35,
+      "signature": "balance, request, actor, action, reserved=0, used=0, reason=''"
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "name": "dashboard",
+      "line": 40,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "name": "decide",
+      "line": 58,
+      "signature": "request, tenant_id, request_id"
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "name": "__init__",
+      "line": 18,
+      "signature": "self, *args, tenant_id, **kwargs"
+    },
+    {
+      "path": "apps/core/hr_views.py",
+      "name": "clean",
+      "line": 21,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/inventory_views.py",
+      "name": "dashboard",
+      "line": 35,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/inventory_views.py",
+      "name": "clean_code",
+      "line": 13,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/inventory_views.py",
+      "name": "__init__",
+      "line": 19,
+      "signature": "self, tenant_id, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/inventory_views.py",
+      "name": "clean",
+      "line": 26,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/management/commands/security_operator.py",
+      "name": "add_arguments",
+      "line": 9,
+      "signature": "self, p"
+    },
+    {
+      "path": "apps/core/management/commands/security_operator.py",
+      "name": "handle",
+      "line": 13,
+      "signature": "self, *args, **o"
+    },
+    {
+      "path": "apps/core/management/commands/seed_advanced_finance.py",
+      "name": "handle",
+      "line": 8,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_crm.py",
+      "name": "handle",
+      "line": 7,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_employees.py",
+      "name": "handle",
+      "line": 9,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_finance.py",
+      "name": "handle",
+      "line": 7,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_hr.py",
+      "name": "handle",
+      "line": 8,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_inventory.py",
+      "name": "handle",
+      "line": 7,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_procurement.py",
+      "name": "handle",
+      "line": 7,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_projects.py",
+      "name": "handle",
+      "line": 9,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_sales.py",
+      "name": "handle",
+      "line": 7,
+      "signature": "self, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/management/commands/seed_workflows.py",
+      "name": "handle",
+      "line": 8,
+      "signature": "self, *args, **options"
+    },
+    {
+      "path": "apps/core/management/commands/tenant_operator.py",
+      "name": "add_arguments",
+      "line": 12,
+      "signature": "self, p"
+    },
+    {
+      "path": "apps/core/management/commands/tenant_operator.py",
+      "name": "handle",
+      "line": 16,
+      "signature": "self, *args, **o"
+    },
+    {
+      "path": "apps/core/migrations/0002_tenant_candidate.py",
+      "name": "backfill",
+      "line": 4,
+      "signature": "apps, schema_editor"
+    },
+    {
+      "path": "apps/core/migrations/0002_tenant_candidate.py",
+      "name": "pk",
+      "line": 10,
+      "signature": ""
+    },
+    {
+      "path": "apps/core/migrations/0002_tenant_candidate.py",
+      "name": "fk",
+      "line": 11,
+      "signature": "to, **kwargs"
+    },
+    {
+      "path": "apps/core/migrations/0002_tenant_candidate.py",
+      "name": "org_fields",
+      "line": 12,
+      "signature": ""
+    },
+    {
+      "path": "apps/core/migrations/0003_security_candidate.py",
+      "name": "initialise_demo",
+      "line": 4,
+      "signature": "apps, schema_editor"
+    },
+    {
+      "path": "apps/core/migrations/0004_employee_candidate.py",
+      "name": "pk",
+      "line": 4,
+      "signature": ""
+    },
+    {
+      "path": "apps/core/migrations/0004_employee_candidate.py",
+      "name": "fk",
+      "line": 5,
+      "signature": "to"
+    },
+    {
+      "path": "apps/core/migrations/0005_hr_candidate.py",
+      "name": "pk",
+      "line": 4,
+      "signature": ""
+    },
+    {
+      "path": "apps/core/migrations/0005_hr_candidate.py",
+      "name": "fk",
+      "line": 5,
+      "signature": "to, **kw"
+    },
+    {
+      "path": "apps/core/migrations/0005_hr_candidate.py",
+      "name": "dec",
+      "line": 6,
+      "signature": "**kw"
+    },
+    {
+      "path": "apps/core/migrations/0006_workflow_candidate.py",
+      "name": "pk",
+      "line": 4,
+      "signature": ""
+    },
+    {
+      "path": "apps/core/migrations/0006_workflow_candidate.py",
+      "name": "fk",
+      "line": 5,
+      "signature": "to, **kw"
+    },
+    {
+      "path": "apps/core/models.py",
+      "name": "_get_session_auth_hash",
+      "line": 7,
+      "signature": "self, secret=None"
+    },
+    {
+      "path": "apps/core/privacy_middleware.py",
+      "name": "__init__",
+      "line": 5,
+      "signature": "self, get_response"
+    },
+    {
+      "path": "apps/core/privacy_middleware.py",
+      "name": "__call__",
+      "line": 7,
+      "signature": "self, request"
+    },
+    {
+      "path": "apps/core/procurement_views.py",
+      "name": "dashboard",
+      "line": 35,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/procurement_views.py",
+      "name": "decide",
+      "line": 61,
+      "signature": "request, tenant_id, order_id"
+    },
+    {
+      "path": "apps/core/procurement_views.py",
+      "name": "clean_code",
+      "line": 14,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/procurement_views.py",
+      "name": "__init__",
+      "line": 20,
+      "signature": "self, tenant_id, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/procurement_views.py",
+      "name": "clean",
+      "line": 27,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/project_views.py",
+      "name": "dashboard",
+      "line": 37,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/project_views.py",
+      "name": "decide",
+      "line": 63,
+      "signature": "request, tenant_id, task_id"
+    },
+    {
+      "path": "apps/core/project_views.py",
+      "name": "__init__",
+      "line": 23,
+      "signature": "self, tenant_id, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/project_views.py",
+      "name": "clean",
+      "line": 29,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "build_reports",
+      "line": 13,
+      "signature": "tid"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "safe_cell",
+      "line": 38,
+      "signature": "value"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "dashboard",
+      "line": 45,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "scope",
+      "line": 14,
+      "signature": "model"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "statuses",
+      "line": 15,
+      "signature": "model"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "order_value",
+      "line": 17,
+      "signature": "model, status"
+    },
+    {
+      "path": "apps/core/reporting_views.py",
+      "name": "row",
+      "line": 54,
+      "signature": "*values"
+    },
+    {
+      "path": "apps/core/sales_views.py",
+      "name": "dashboard",
+      "line": 30,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/sales_views.py",
+      "name": "decide",
+      "line": 51,
+      "signature": "request, tenant_id, order_id"
+    },
+    {
+      "path": "apps/core/sales_views.py",
+      "name": "__init__",
+      "line": 14,
+      "signature": "self, tenant_id, *args, **kwargs"
+    },
+    {
+      "path": "apps/core/sales_views.py",
+      "name": "clean",
+      "line": 22,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/services.py",
+      "name": "user_scope",
+      "line": 7,
+      "signature": "user"
+    },
+    {
+      "path": "apps/core/services.py",
+      "name": "tenant_context",
+      "line": 18,
+      "signature": "user, tenant_id"
+    },
+    {
+      "path": "apps/core/services.py",
+      "name": "has_permission",
+      "line": 29,
+      "signature": "user, permission"
+    },
+    {
+      "path": "apps/core/services.py",
+      "name": "require_permission",
+      "line": 40,
+      "signature": "user, permission"
+    },
+    {
+      "path": "apps/core/services.py",
+      "name": "audit_security",
+      "line": 44,
+      "signature": "user, tenant_id, action, outcome"
+    },
+    {
+      "path": "apps/core/tasks.py",
+      "name": "add",
+      "line": 3,
+      "signature": "a, b"
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "name": "operator_only",
+      "line": 10,
+      "signature": ""
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "name": "record",
+      "line": 15,
+      "signature": "action, registration=None, tenant=None, reason=''"
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "name": "register",
+      "line": 19,
+      "signature": "code, name, industry, email"
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "name": "review",
+      "line": 29,
+      "signature": "code, decision, reason"
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "name": "provision",
+      "line": 38,
+      "signature": "code, username, city, departments, warehouse_count"
+    },
+    {
+      "path": "apps/core/tenant_operations.py",
+      "name": "set_lifecycle",
+      "line": 58,
+      "signature": "code, action, reason"
+    },
+    {
+      "path": "apps/core/views.py",
+      "name": "home",
+      "line": 10,
+      "signature": "request"
+    },
+    {
+      "path": "apps/core/views.py",
+      "name": "health",
+      "line": 14,
+      "signature": "request"
+    },
+    {
+      "path": "apps/core/views.py",
+      "name": "companies",
+      "line": 23,
+      "signature": "request"
+    },
+    {
+      "path": "apps/core/views.py",
+      "name": "switch_company",
+      "line": 30,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/views.py",
+      "name": "company_workspace",
+      "line": 40,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/views.py",
+      "name": "security_audit",
+      "line": 63,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/workflow_models.py",
+      "name": "__str__",
+      "line": 13,
+      "signature": "self"
+    },
+    {
+      "path": "apps/core/workflow_views.py",
+      "name": "dashboard",
+      "line": 20,
+      "signature": "request, tenant_id"
+    },
+    {
+      "path": "apps/core/workflow_views.py",
+      "name": "decide",
+      "line": 31,
+      "signature": "request, tenant_id, instance_id"
+    },
+    {
+      "path": "apps/core/workflow_views.py",
+      "name": "__init__",
+      "line": 13,
+      "signature": "self, *args, tenant_id, **kwargs"
+    },
+    {
+      "path": "config/settings/local.py",
+      "name": "secret",
+      "line": 5,
+      "signature": "name"
+    },
+    {
+      "path": "tests/test_foundation.py",
+      "name": "test_anonymous_denied",
+      "line": 7,
+      "signature": ""
+    },
+    {
+      "path": "tests/test_foundation.py",
+      "name": "test_permissions_fail_closed",
+      "line": 11,
+      "signature": ""
+    },
+    {
+      "path": "tests/test_foundation.py",
+      "name": "test_shell",
+      "line": 14,
+      "signature": "client"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{% extends 'erp_base.html' %}{% block content %}
+<section><h1>Register client company</h1><p>Creates a new company, its administrator, headquarters, eight departments, one warehouse and twelve module settings. The company stays CONFIGURING until activation is implemented in V17.3.</p><form method="post" class="form-fields">{% csrf_token %}{{ form.as_p }}<button type="submit">Register and provision</button> <a href="{% url 'owner_directory' %}">Cancel</a></form></section>
+{% endblock %}

@@ -1,0 +1,72 @@
+x-app: &app
+  build: .
+  environment:
+    DJANGO_SETTINGS_MODULE: config.settings.local
+    DB_HOST: db
+    REDIS_HOST: redis
+  depends_on:
+    db: {condition: service_healthy}
+    redis: {condition: service_healthy}
+services:
+  db:
+    image: postgres:18-bookworm
+    environment:
+      POSTGRES_DB: p06_erp
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_admin
+    secrets: [postgres_admin, db_migrator, db_runtime]
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./infra/postgres:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U postgres -d p06_erp']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:8-alpine
+    secrets: [redis_password]
+    command: [sh, -c, 'exec redis-server --appendonly yes --requirepass "$$(cat /run/secrets/redis_password)"']
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: [CMD-SHELL, 'REDISCLI_AUTH=$$(cat /run/secrets/redis_password) redis-cli ping | grep PONG']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  migrate:
+    <<: *app
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.local
+      DB_HOST: db
+      REDIS_HOST: redis
+      DB_ROLE: migrator
+    secrets: [db_migrator, redis_password, django_key]
+    command: [python, manage.py, migrate, --noinput]
+  web:
+    <<: *app
+    secrets: [db_runtime, redis_password, django_key]
+    ports: ['127.0.0.1:8000:8000']
+    command: [python, manage.py, runserver, '0.0.0.0:8000', --noreload]
+  worker:
+    <<: *app
+    secrets: [db_runtime, redis_password, django_key]
+    command: [celery, -A, config, worker, --concurrency=1, -l, WARNING]
+  tools:
+    <<: *app
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.local
+      DB_HOST: db
+      REDIS_HOST: redis
+      DB_ROLE: migrator
+    secrets: [db_migrator, db_runtime, redis_password, django_key]
+    volumes: ['./KNOWLEDGE_BASE:/app/KNOWLEDGE_BASE', './evidence:/app/evidence']
+    command: [python, manage.py, check]
+volumes:
+  pgdata:
+  redisdata:
+secrets:
+  postgres_admin: {file: ./.secrets/postgres_admin}
+  db_migrator: {file: ./.secrets/db_migrator}
+  db_runtime: {file: ./.secrets/db_runtime}
+  redis_password: {file: ./.secrets/redis_password}
+  django_key: {file: ./.secrets/django_key}

@@ -1,0 +1,18 @@
+# Build against the exact locally validated dependency lock, not floating packages.
+FROM python:3.12-slim-bookworm
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY locks/dev.txt /tmp/dev.txt
+RUN pip install --no-cache-dir --require-hashes -r /tmp/dev.txt && pip check
+# AWS CA bundle for verified RDS TLS. Build fails if retrieval fails.
+RUN python -c "import urllib.request; urllib.request.urlretrieve('https://truststore.pki.rds.amazonaws.com/global/global-bundle.pem','/etc/ssl/certs/rds-global.pem')" && useradd -m -u 10001 erp
+COPY --chown=erp:erp apps /app/apps
+COPY --chown=erp:erp config /app/config
+COPY --chown=erp:erp templates /app/templates
+COPY --chown=erp:erp CODES /app/CODES
+COPY --chown=erp:erp manage.py /app/manage.py
+COPY --chown=erp:erp CLOUD_ENGINEERING_TERRAFORM/cloud_app /app/cloud_app
+USER erp
+ENV DJANGO_SETTINGS_MODULE=config.settings.cloud
+CMD ["gunicorn","cloud_app.wsgi:application","--bind","0.0.0.0:8000","--workers","2","--threads","2","--timeout","60","--error-logfile","-"]
+

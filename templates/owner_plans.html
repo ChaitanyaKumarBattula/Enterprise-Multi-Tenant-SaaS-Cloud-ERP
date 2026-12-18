@@ -1,0 +1,5 @@
+{% extends 'erp_base.html' %}{% block content %}
+<section><h1>Annual subscription plans</h1><p><a href="{% url 'owner_directory' %}">Client directory</a> · <a href="{% url 'owner_audit' %}">Owner audit history</a></p><p>Demonstration catalogue in INR. No payment or access changes occur here. Company controls still select modules, subject to the paid plan: Standard M01–M04, M10, M12; Professional all except M11 reporting; Enterprise all twelve. Existing unmanaged demo companies retain access.</p></section>
+<section><h2>Current plans</h2><div class="table-scroll"><table><thead><tr><th>Plan</th><th>Annual price (INR)</th><th>User limit</th><th>Revision</th></tr></thead><tbody>{% for code,price,limit,revision in rows %}<tr><td>{{ code|title }}</td><td>₹{{ price|floatformat:2 }}</td><td>{{ limit }}</td><td>{{ revision }}</td></tr>{% endfor %}</tbody></table></div></section>
+<section><h2>Modify plan</h2><p>Enter the current revision from the table. Changes apply to future pricing; no existing tenant is altered.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Save plan</button></form></section>
+{% endblock %}

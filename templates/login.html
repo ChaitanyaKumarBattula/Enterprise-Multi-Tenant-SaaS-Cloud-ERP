@@ -1,0 +1,7 @@
+{% extends 'erp_base.html' %}{% block content %}
+<section><h1>Sign in</h1><form method="post">{% csrf_token %}{{ form.non_field_errors }}
+<p>{{ form.username.label_tag }} {{ form.username }} {{ form.username.errors }}</p>
+<p>{{ form.password.label_tag }} <span style="display:inline-flex;align-items:center;gap:6px">{{ form.password }}<button type="button" id="password-toggle" aria-label="Show password" aria-pressed="false" title="Show password" style="padding:8px;line-height:1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path id="eye-slash" d="M3 3l18 18" style="display:none"/></svg></button></span> {{ form.password.errors }}</p>
+{% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}<button>Sign in</button></form></section>
+<script>const toggle=document.getElementById('password-toggle'); const field=document.getElementById('{{ form.password.id_for_label }}'); toggle.addEventListener('click',()=>{const show=field.type==='password'; field.type=show?'text':'password'; toggle.setAttribute('aria-pressed',String(show)); const label=show?'Hide password':'Show password'; toggle.setAttribute('aria-label',label); toggle.title=label; document.getElementById('eye-slash').style.display=show?'':'none';});</script>
+{% endblock %}

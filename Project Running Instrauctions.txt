@@ -1,0 +1,7 @@
+Project execution:
+1. Extract the ZIP to D:\ERP.
+2. Start Docker Desktop and ensure the engine is running.
+3. Double-click Run_Project.cmd.
+4. Select Option 1 — Environment Setup.
+5. Select Option 2 — Integrated System Validation (strongly recommended for the first installation).
+6. Select Option 3 — Open Web Application.

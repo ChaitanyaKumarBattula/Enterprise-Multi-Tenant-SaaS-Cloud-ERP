@@ -1,0 +1,19 @@
+# Strict allowlist: local credentials, evidence, state, Git, backups are excluded.
+**
+!apps/
+!apps/**
+!config/
+!config/**
+!templates/
+!templates/**
+!CODES/
+!CODES/**
+!manage.py
+!locks/
+!locks/dev.txt
+!CLOUD_ENGINEERING_TERRAFORM/
+!CLOUD_ENGINEERING_TERRAFORM/cloud_app/
+!CLOUD_ENGINEERING_TERRAFORM/cloud_app/**
+**/__pycache__
+**/*.pyc
+

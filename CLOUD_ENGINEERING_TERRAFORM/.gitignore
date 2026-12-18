@@ -1,0 +1,14 @@
+Credential_file.json
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.auto.tfvars.json
+.terraform.tfstate.lock.info
+kubeconfig*
+AWS_Access_Details.txt
+evidence/
+crash.log
+crash.*.log
+*.secret
+deployment_identity.json
